@@ -1,7 +1,5 @@
 # KIT EduPortal - AI-Powered Education Management System
 
-## BUILDATHON 2026 | TEAM SKMP | KIT Hackathon
-
 ### Features
 - 3 Role Dashboards: Admin, Teacher, Student
 - Live AI Academic Advisor (Claude API)
